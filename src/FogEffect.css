@@ -1,0 +1,16 @@
+/* FogAnimation.module.css */
+.fog-image {
+  position: absolute;
+  bottom: 0;
+  left: -100%;
+  animation: moveLeftToRight 10s linear infinite;
+}
+
+@keyframes moveLeftToRight {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%); /* Adjust the distance to move */
+  }
+}
